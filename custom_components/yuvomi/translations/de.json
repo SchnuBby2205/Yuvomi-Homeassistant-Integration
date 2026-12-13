@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Yuvomi verbinden",
+        "description": "Basis-URL deiner Yuvomi-Instanz (z. B. https://kalender.example.duckdns.org) und ein API-Token mit den Scopes tasks:read und tasks:write.",
+        "data": { "url": "URL", "api_key": "API-Token" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Yuvomi ist nicht erreichbar.",
+      "invalid_auth": "Token ungültig oder Scope fehlt."
+    },
+    "abort": { "already_configured": "Diese Yuvomi-Instanz ist bereits eingerichtet." }
+  }
+}

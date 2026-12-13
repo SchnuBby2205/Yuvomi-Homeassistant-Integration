@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Yuvomi",
+        "description": "Base URL of your Yuvomi instance and an API token with the scopes tasks:read and tasks:write.",
+        "data": { "url": "URL", "api_key": "API token" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach Yuvomi.",
+      "invalid_auth": "Invalid token or missing scope."
+    },
+    "abort": { "already_configured": "This Yuvomi instance is already configured." }
+  }
+}

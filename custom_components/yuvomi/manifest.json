@@ -1,0 +1,11 @@
+{
+  "domain": "yuvomi",
+  "name": "Yuvomi",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/ulsklyc/yuvomi",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/ulsklyc/yuvomi/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}
